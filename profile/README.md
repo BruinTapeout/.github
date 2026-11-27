@@ -26,11 +26,11 @@ using the same flow industry silicon teams use.
 | # | Chip | Process | Status |
 |:-:|:--|:--|:--|
 | **01** | [8-bit Modified RISC-V CPU](https://github.com/BruinTapeout/risc_v_tt) | SkyWater 130 nm · Tiny Tapeout SKY26c | Taped out Sept 2026 · in fabrication |
-| **02** | Low-power SoC | TSMC 65 nm · Muse Semiconductor MPW | In design · funded |
+| **02** | OoO Core | TSMC 65 nm · Muse Semiconductor MPW | In Design · funded |
 
 ### Chip 000: 8-bit Modified RISC-V CPU
 
-Our proof-of-concept chip. It's a RISC-V-inspired 8-bit processor that fits in a single Tiny Tapeout tile; we co-designed the ISA and the microarchitecture to fit that area budget. An RP2040 loads a program over SPI, starts or single-steps the CPU, and reads the result back.
+Our simplest proof-of-concept chip. It's a RISC-V-inspired 8-bit processor that fits in a single Tiny Tapeout tile; we co-designed the ISA and the microarchitecture to fit that area budget. An RP2040 loads a program over SPI, starts or single-steps the CPU, and reads the result back.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/BruinTapeout/bruin-tapeout-website/main/assets/images/projects/riscv8-block-diagram.svg" alt="Block diagram: an RP2040 drives the spi_slave over SPI, which loads instruction memory and controls cpu_top (run controller, PC, imem, control, register file, ALU, dmem). dmem drives the output pins uo[7:0]." width="860">
