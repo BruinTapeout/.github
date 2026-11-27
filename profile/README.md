@@ -70,7 +70,7 @@ Our training material is open!
 
 | Repo | What's inside |
 |:--|:--|
-| [**pd-wiki**](https://github.com/BruinTapeout/pd-wiki) | A 29-page, 243-figure guide to ASIC physical design, from MOSFETs to signoff, plus an Innovus command reference and interview questions |
+| [**pd-wiki**](https://bruintapeout.github.io/pd-wiki/) | A 29-page, 243-figure guide to ASIC physical design, from MOSFETs to signoff, plus an Innovus command reference and interview questions |
 | [**pd_assignment_template**](https://github.com/BruinTapeout/pd_assignment_template) | Take Chip 000's RTL through Genus synthesis and Innovus place-and-route, setting up the MCMM corners and analysis views yourself |
 | [**dv_assignment**](https://github.com/BruinTapeout/dv_assignment) | Verify sync FIFOs with cocotb, check CDC synchronizers and an async FIFO, and formally prove a round-robin arbiter with SymbiYosys |
 | [**capstone-skeleton-code**](https://github.com/BruinTapeout/capstone-skeleton-code) | A single-cycle 8-bit CPU skeleton: design your own ISA, finish the datapath, add an SPI slave |
