@@ -81,9 +81,8 @@ Our training material is open!
 
 ## Leadership
 
-| | |
-|:--|:--|
 | Emma Cao | Project Lead · Physical Design Lead |
+|:--|:--|
 | Akilesh (Aki) Subramaniam | Architecture Lead · ASIC Design Lead |
 | Jerry Huang | Architecture Lead · Physical Design Lead |
 | Jessie Chan | Verification Lead |
