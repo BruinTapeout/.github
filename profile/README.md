@@ -47,9 +47,9 @@ Our proof-of-concept chip. It's a RISC-V-inspired 8-bit processor that fits in a
 | **Verification** | cocotb module tests, SVA assertions, program-level simulations, STA review at the SS and FF corners |
 | **Flow** | SystemVerilog → Tiny Tapeout's LibreLane (OpenROAD) flow → GDS |
 
-### Chip 02: Low-power SoC
+### Chip 001: Out-of-Order CPU
 
-This is our first full-scale tapeout: a multi-project wafer run on **TSMC 65 nm** through Muse Semiconductor, many times larger than Chip 01. There's no Tiny Tapeout harness this time, so we're designing our own pad ring, clocking and peripherals, and using ASIC-specific techniques to push power efficiency. The whole chip goes through the commercial flow: Genus, Innovus, Calibre.
+This is our first full-scale tapeout: a multi-project wafer run on **TSMC 65 nm** through Muse Semiconductor, many times larger than Chip 000. There's no Tiny Tapeout harness this time, so we're designing our own pad ring, clocking and peripherals, and using ASIC-specific techniques to push power efficiency. The whole chip goes through the commercial flow: Genus, Innovus, Calibre.
 
 ---
 
@@ -74,22 +74,11 @@ Our training material is open:
 | [**pd-wiki**](https://github.com/BruinTapeout/pd-wiki) | A 29-page, 243-figure guide to ASIC physical design, from MOSFETs to signoff, plus an Innovus command reference and interview questions |
 | [**pd_assignment_template**](https://github.com/BruinTapeout/pd_assignment_template) | Take Chip 01's RTL through Genus synthesis and Innovus place-and-route, setting up the MCMM corners and analysis views yourself |
 | [**dv_assignment**](https://github.com/BruinTapeout/dv_assignment) | Verify sync FIFOs with cocotb, check CDC synchronizers and an async FIFO, and formally prove a round-robin arbiter with SymbiYosys |
-| [**msi-toy**](https://github.com/BruinTapeout/msi-toy) | Model an MSI cache-coherence controller as a Mealy FSM, then write the testbench that proves it |
 | [**capstone-skeleton-code**](https://github.com/BruinTapeout/capstone-skeleton-code) | A single-cycle 8-bit CPU skeleton: design your own ISA, finish the datapath, add an SPI slave |
 
 **Chip source:** [risc_v_tt](https://github.com/BruinTapeout/risc_v_tt) (Chip 01 Tiny Tapeout submission: RTL, cocotb tests, GDS CI) · [risc_v](https://github.com/BruinTapeout/risc_v) (original development RTL)
 
 ---
-
-## Timeline
-
-| When | Milestone |
-|:--|:--|
-| Spring 2026 | Founded at UCLA; first lines of RTL |
-| Sept 2026 | **First tapeout**: Chip 01 on SkyWater 130 nm through Tiny Tapeout |
-| Fall 2026 | 40+ students join the pilot program; capstone teams design their own CPUs |
-| **Now** | Full-scale tapeout in progress: low-power SoC on TSMC 65 nm |
-| Up next | Chip 01 comes back from the fab for bring-up |
 
 ## Leadership
 
