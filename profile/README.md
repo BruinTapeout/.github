@@ -15,7 +15,7 @@ using the same flow industry silicon teams use.
 [![Flow](https://img.shields.io/badge/flow-Genus_%E2%86%92_Innovus_%E2%86%92_Calibre-5c5653?style=flat-square)](#how-we-work)
 
 <!-- TODO: point "Website" at the GitHub Pages URL once it's live -->
-[Website](https://github.com/BruinTapeout/bruin-tapeout-website) · [PD Wiki](https://github.com/BruinTapeout/pd-wiki) · [Our first chip](https://tinytapeout.com/chips/ttsky26c/tt_um_spi_reg_bank) · [Contact](mailto:bruintapeout@gmail.com)
+[Website](https://github.com/BruinTapeout/bruin-tapeout-website) · [PD Wiki](https://github.com/BruinTapeout/pd-wiki) · [Our First Chip](https://tinytapeout.com/chips/ttsky26c/tt_um_spi_reg_bank) · [Contact](mailto:bruintapeout@gmail.com)
 
 </div>
 
