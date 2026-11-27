@@ -36,8 +36,6 @@ Our proof-of-concept chip. It's a RISC-V-inspired 8-bit processor that fits in a
   <img src="https://raw.githubusercontent.com/BruinTapeout/bruin-tapeout-website/main/assets/images/projects/riscv8-block-diagram.svg" alt="Block diagram: an RP2040 drives the spi_slave over SPI, which loads instruction memory and controls cpu_top (run controller, PC, imem, control, register file, ALU, dmem). dmem drives the output pins uo[7:0]." width="860">
 </p>
 
-| Spec | Detail |
-|:--|:--|
 | **Process** | SkyWater SKY130 (130 nm), Tiny Tapeout SKY26c, [project #654](https://tinytapeout.com/chips/ttsky26c/tt_um_spi_reg_bank) |
 | **Area** | 1×1 tile (~167 × 108 µm) |
 | **Clock** | 50 MHz target; timing closed at the slow-slow corner with ~4–5 ns of slack |
