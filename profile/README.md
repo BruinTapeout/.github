@@ -37,6 +37,7 @@ Our proof-of-concept chip. It's a RISC-V-inspired 8-bit processor that fits in a
 </p>
 
 | **Process** | SkyWater SKY130 (130 nm), Tiny Tapeout SKY26c, [project #654](https://tinytapeout.com/chips/ttsky26c/tt_um_spi_reg_bank) |
+|:--|:--|
 | **Area** | 1×1 tile (~167 × 108 µm) |
 | **Clock** | 50 MHz target; timing closed at the slow-slow corner with ~4–5 ns of slack |
 | **ISA** | 8-bit R-type / I-type instructions, 4 × 8-bit registers, 4-entry instruction memory |
