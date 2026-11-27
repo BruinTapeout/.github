@@ -96,9 +96,9 @@ Our training material is open!
 
 Supported by **Cadence Design Systems**. If you want to back student tapeouts and meet our members, [get in touch](mailto:bruintapeout@gmail.com?subject=Sponsorship%20inquiry).
 
-## Join us
+## Join Us!
 
-UCLA students interested in architecture, verification or physical design: [email us](mailto:bruintapeout@gmail.com?subject=Joining%20Bruin%20Tapeout) and tell us a bit about yourself. You don't need tapeout experience; that's what we're here for.
+UCLA students interested in architecture, verification or physical design: [email us](mailto:bruintapeout@gmail.com?subject=Joining%20Bruin%20Tapeout) and tell us a bit about yourself. You don't need tapeout experience; that's what we're here for :)
 
 <div align="center">
 <sub>Bruin Tapeout · Boelter Hall 2825, UCLA · <a href="mailto:bruintapeout@gmail.com">bruintapeout@gmail.com</a></sub>
